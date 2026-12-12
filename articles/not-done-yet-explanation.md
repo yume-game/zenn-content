@@ -137,3 +137,4 @@ https://yume-webdesign.com/games/codereview
 ## 参考にした資料
 
 - Anderson, N. H. (1968). Likableness ratings of 555 personality-trait words. Journal of Personality and Social Psychology, 9(3), 272–279. https://doi.org/10.1037/h0025907
+
