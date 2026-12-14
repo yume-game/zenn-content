@@ -131,3 +131,4 @@ https://yume-webdesign.com/games/space
 - Kross, E., Ayduk, O., & Mischel, W. (2005). When asking "why" does not hurt: Distinguishing rumination from reflective processing of negative emotions. Psychological Science, 16(9), 709–715. https://doi.org/10.1111/j.1467-9280.2005.01600.x
 - Peterson, C., & Seligman, M. E. P. (1984). Causal explanations as a risk factor for depression: Theory and evidence. Psychological Review, 91(3), 347–374. https://doi.org/10.1037/0033-295X.91.3.347
 - Neff, K. D. (2003). Self-compassion: An alternative conceptualization of a healthy attitude toward oneself. Self and Identity, 2(2), 85–101. https://doi.org/10.1080/15298860309032
+
