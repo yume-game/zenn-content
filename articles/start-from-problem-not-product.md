@@ -104,3 +104,4 @@ AIで作るのは簡単になっても、**悩むのは人間本人**です。�
 - 著者インタビュー（リアルサウンド ブック、2023）https://realsound.jp/book/2023/06/post-1356241.html
 - Google Glass Is Dead; Long Live Smart Glasses（MIT Technology Review、2014）https://www.technologyreview.com/2014/11/26/169918/google-glass-is-dead-long-live-smart-glasses/
 - Google Glass（Wikipedia 英語版）https://en.wikipedia.org/wiki/Google_Glass
+
